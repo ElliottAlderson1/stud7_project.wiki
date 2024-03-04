@@ -3,16 +3,12 @@
 ## Basic skillz
 
 * [VM by SSH](#T1-Access-VM-over-SSH)
-* [Creating Directories and files in the Linux shell](#task-2-creating-directories-and-files-in-the-linux-shell)
+* [Directories and files](#T2-directories-and-files)
 * [Manipulate text using the ](#task-3-manipulating-text-using-the-echo-cat-and-redirection-commands)`echo`, `cat`, and redirection commands
 * [Handling special characters with quotations and escape characters](#task-4-handling-special-characters-with-quotations-and-escape-characters)
 * [Man Pages Documentation](#task-5-accessing-program-documentation-from-the-linux-shell)
 
-### Resources
-
-* See instructional material
-
-### Task 1 - Access VM over SSH
+### T1 - Access VM over SSH
 
 #### Step 1 - Open the Command Prompt program on Windows
 
@@ -42,7 +38,7 @@
   [<stud#>@<student_vm> ~]$
   ```
 
-### Task 2 - Creating directories and files in the Linux shell
+### T2 directories and files
 
 #### Step 1 - Create directories in the Linux shell
 
