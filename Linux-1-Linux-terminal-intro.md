@@ -306,5 +306,3 @@ Multiple commands can be seperated by a semi-colon `;`
   ```shell
   info ls
   ```
-
-  > Navigate through the pages with the following commands: `p` previous page, `n` next page, `q` exit.
