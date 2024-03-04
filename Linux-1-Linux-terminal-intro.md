@@ -2,7 +2,7 @@
 
 ## Basic skillz
 
-* [Accessing VM over SSH](#1-Accessing-VM-over-SSH)
+* [VM by SSH](#T1-Access-VM-over-SSH)
 * [Creating Directories and files in the Linux shell](#task-2-creating-directories-and-files-in-the-linux-shell)
 * [Manipulate text using the ](#task-3-manipulating-text-using-the-echo-cat-and-redirection-commands)`echo`, `cat`, and redirection commands
 * [Handling special characters with quotations and escape characters](#task-4-handling-special-characters-with-quotations-and-escape-characters)
@@ -12,7 +12,7 @@
 
 * See instructional material
 
-### Task 1 - Accessing your student VM from the Command prompt using SSH
+### Task 1 - Access VM over SSH
 
 #### Step 1 - Open the Command Prompt program on Windows
 
