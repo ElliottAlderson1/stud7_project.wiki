@@ -2,57 +2,39 @@
 
 ## Basic skillz
 
-* [VM by SSH](#T1-Access-VM-over-SSH)
-* [Directories and files](#T2-directories-and-files)
-* [Manipulate text using the ](#task-3-manipulating-text-using-the-echo-cat-and-redirection-commands)`echo`, `cat`, and redirection commands
-* [Handling special characters with quotations and escape characters](#task-4-handling-special-characters-with-quotations-and-escape-characters)
-* [Man Pages Documentation](#task-5-accessing-program-documentation-from-the-linux-shell)
-
 ### T1 - Access VM over SSH
 
-#### Step 1 - Open the Command Prompt program on Windows
-
-* Click in the Windows search bar at the bottom left of your student laptop, type `Command Prompt`, and click on the Command Prompt program to open it.
-* Once the Command Prompt program opens, click inside it's window.
-
-#### Step 2 - Remotely connect to your Student Virtual Machine(VM) using SSH
-
-* Enter the SSH commands into the Command Prompt program using `your` student number and student VM IP address.
+#### Open CMD
 
   ```shell
-  ssh <stud#>@<student_vm_ip_address>
+  ssh <user>@<ip_address>
   ```
 
 > If you are prompted with "Are you sure you want to continue connecting (yes/no/\[fingerprint\])?" enter yes
 
-* Press `enter`.
-* When prompted, enter your student password for the student VM
-
   ```shell
-  <stud#>@<student_vm_ip_address> password:
+  ssh <user>@<ip_address> password:
   ```
-* Press `enter`.
 * If login was successful, you will see a new prompt similar to the one below:
 
   ```shell
-  [<stud#>@<student_vm> ~]$
+  [ssh <user>@<ip_address>~]$
   ```
 
 ### T2 directories and files
 
-#### Step 1 - Create directories in the Linux shell
-
-* Create the new folder `Documents` using the `make directory` command `mkdir`:
+#### Create directories
+* new folder `Documents`:
 
   ```shell
   mkdir Documents
   ```
-* Create the new folder `Configuration_files` using the `make directory` command `mkdir`:
+* new folder `Configuration_files`:
 
   ```shell
   mkdir Configuration_files
   ```
-* Change to the directory `Documents` using the `change directory` command `cd`:
+* Change to the directory `Documents`:
 
   ```shell
   cd Documents
