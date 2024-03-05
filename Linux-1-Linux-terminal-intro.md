@@ -68,5 +68,5 @@ chrony - NTP implementation.
 3. Enter passphrase
 4. Public is .pub/Private no file extension.
 
-### Fix weird SSH bug
+### SSH bug fix
 ```restorecon -R -v ~/.ssh```
