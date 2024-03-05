@@ -13,6 +13,7 @@ flowchart LR
 
 
 ![image](uploads/5b366d55effa853641adce94ae6ca556/image.png)
+![git_cheat_sheet](uploads/f3d39fde46508a43d63d3d8ca3fcd3a9/git_cheat_sheet.png)
 
 
 
