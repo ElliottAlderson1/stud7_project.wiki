@@ -2,4 +2,3 @@
 
 - [Linux Terminal](Linux-1-Linux-terminal-intro)
 - [Create VM w/ ESXi](VM creation)
-- [Git](Git)
