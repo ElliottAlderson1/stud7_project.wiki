@@ -1,6 +1,6 @@
-[Linux_Cheatsheet__Joe_.pdf](uploads/9afbe0e0a23f2caf75702822a7f0ca07/Linux_Cheatsheet__Joe_.pdf)
 
-# Other Commands that may be Helpful
+
+# Other Commands 
 
 
 ```
@@ -62,7 +62,3 @@ chrony - NTP implementation.
 ### System Administration Verification Commands
 - ```cat /etc/passwd``` - Contains users and any extra info provided.
 - ```cat /etc/groups``` - Contains group information.
-
-### Navigation
----
-[Home](Home) | [Mod 1](Mod 1) | [Mod 2](Mod 2) | [Mod 3](Mod 3) | [Mod 4](Mod 4)
