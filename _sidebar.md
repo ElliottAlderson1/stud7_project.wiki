@@ -4,10 +4,7 @@
   - <details><summary>[Linux](Linux Notes)</summary>
      <ul>[Linux Terminal](Terminal-intro)</ul>
    
-  - <details><summary>[GitLab](GitLab)</summary>
-
-  - <details><summary>[Git](Git Notes)</summary>
-
+ 
 
 - [Module 2 Wiki Page](Module 2 Wiki Page)
 
