@@ -166,3 +166,24 @@ flowchart LR
 - **git status:** see which changes are staged
 - **git reset:** unstage all changes followed by name of file(s) to unstage
 - **git restore:** needed to place file back in working tree/directory
+
+## SSH Key Pair Generation
+**Process For Generating Keys**
+1. The following commands are all executed from the command line on your workstation:
+**ssh-keygen -t rsa -b 2048**
+2. Which will display the following:
+**Generating public/private rsa key pair. 
+Enter file in which to save the key (/root/.ssh/id_rsa):** 
+3. Hit Enter to accept the default location. Next the system will show:
+**Enter passphrase (empty for no passphrase):**
+4. So just hit Enter here. Finally, it will ask for you to re-enter the passphrase:
+**Enter same passphrase again:**
+5. So hit Enter a final time.
+
+You now should have an RSA type public and private key pair in your .ssh directory:
+
+**cat ~/.ssh/id_rsa**
+
+**cat ~/.ssh/id_rsa.pub**
+
+**. .. id_rsa id_rsa.pub**
