@@ -7,3 +7,5 @@
 - [GitLab](GitLab Notes)
 
 - [Git](Git)
+
+- [VS Code](VS Code)
