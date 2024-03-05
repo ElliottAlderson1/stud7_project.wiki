@@ -119,3 +119,11 @@ flowchart LR
      - Input the ``git remote add origin < SSH clone address from previous step >``
      - Verify using ``git remote -v``
 
+**Create Local Clone of Remote Repository**
+**Procedures/Commands**
+
+1. Open Git Bash
+2. ``cd`` to desired directory
+3. Run the ``git clone < SSH clone address copied from GitLab > ``
+4. Verify using ``git remote -v``
+
