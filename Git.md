@@ -107,3 +107,15 @@ flowchart LR
 - Can checkout to the _master_ or _main_ (verify what your top branch is) using ``git checkout (whatever your top branch is)``
 - To rename a branch use ``git branch -m (old-name) (new-name)``
 
+**Connect Local Repository to Remote Repository**
+**Procedures/Commands**
+
+1. **Get remote repository ssh clone address:**
+     - Login to GitLab
+     - Click the ``Clone`` dropdown and select the ``Copy URL`` button under the ``Clone with SSH`` field
+2. **Add Git remote repository to local Git Repository:**
+     - Open git bash
+     - cd to local folder
+     - Input the ``git remote add origin < SSH clone address from previous step >``
+     - Verify using ``git remote -v``
+
