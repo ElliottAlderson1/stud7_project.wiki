@@ -1,7 +1,6 @@
 # **This page is for Linux How To's**  - [(Home Page)](Home) [(Module 1)](Module 1 Wiki Page)
 
 - [Linux Terminal](Linux-1-Linux-terminal-intro)
-- [Manipulating files](Linux-2-Manipulating-files/directories)
 - [Linux Networking](Linux-5-Networking)
 - [Creating VM's in ESXi](VM-creation)
 - [Linux Search, Extract and Archive Data](Linux-Lab-04-Search,-Extract-and-Archive-Data)
