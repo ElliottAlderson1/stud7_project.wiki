@@ -92,3 +92,18 @@ flowchart LR
 
 
 ![image](uploads/95ca85dab1d398cf3bdb25030c660fd4/image.png)
+
+
+**Procedures/Commands**
+
+**Create Remote Branch:**
+
+- Push local _main_ branch to remote using ``git push -u origin main``
+- Verify using ``git remote -r``
+
+**Create Local Branch:**
+
+- Create a branch using ``git branch (new-branch-name)`` then ``git switch -c(new-branch-name)
+- Can checkout to the _master_ or _main_ (verify what your top branch is) using ``git checkout (whatever your top branch is)``
+- To rename a branch use ``git branch -m (old-name) (new-name)``
+
