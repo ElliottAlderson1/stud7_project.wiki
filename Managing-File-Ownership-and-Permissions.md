@@ -1,7 +1,3 @@
-# Lab 08 Managing File Ownership and Permissions
-
-## In this lab you will cover
-
 * [Accessing your student VM from the Command prompt using SSH](#task-1-accessing-your-student-vm-from-the-command-prompt-using-ssh)
 * [Managing user account group assignments](#task-2-managing-user-account-group-assignments)
 * [Accessing directories and files based on groups and permissions](#task-3-accessing-directories-and-files-based-on-groups-and-permissions)
