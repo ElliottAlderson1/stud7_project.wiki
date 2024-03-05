@@ -62,3 +62,11 @@ chrony - NTP implementation.
 ### System Administration Verification Commands
 - ```cat /etc/passwd``` - Contains users and any extra info provided.
 - ```cat /etc/groups``` - Contains group information.
+
+1. ssh-keygen -t -b 2048
+2. Enter file to save to
+3. Enter passphrase
+4. Public is .pub/Private no file extension.
+
+### Fix weird SSH bug
+```restorecon -R -v ~/.ssh```
