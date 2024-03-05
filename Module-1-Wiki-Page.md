@@ -6,4 +6,4 @@
 
 - [GitLab](GitLab Notes)
 
-- [Git](Git Notes)
+- [Git](Git)
