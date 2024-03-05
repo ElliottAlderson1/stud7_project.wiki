@@ -4,7 +4,7 @@
 
 - [Linux Notes ](Linux Notes)
 
-- [GitLab](GitLab Notes)
+- [GitLab](Git-Lab)
 
 - [Git](Git)
 
