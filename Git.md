@@ -96,7 +96,7 @@ flowchart LR
 
 **Procedures/Commands**
 
-**Create Remote Branch:**
+##Create Remote Branch:
 
 - Push local _main_ branch to remote using ``git push -u origin main``
 - Verify using ``git remote -r``
@@ -127,3 +127,40 @@ flowchart LR
 3. Run the ``git clone < SSH clone address copied from GitLab > ``
 4. Verify using ``git remote -v``
 
+**Git Merge Requests**
+**Procedures/Commands**
+
+1. **Confirm receiving branch:** Execute ``git status`` to ensure HEAD is pointing to correct merge-receiving branch. If needed execute ``git checkout < branch name >`` to switch to the receiving branch
+2. **Fetch latest commits:** Execute ``git fetch`` to pull latest remote commits. Ensure receiving branch has latest updates by executing ``git pull``
+3. **Merging:** Merge can be initiated by ``git merge < branch that will be merged >`` where the inputted branch will merge into receiving branch
+
+**Resolving Conflicts**
+
+- **git status:** identifies conflicted files
+- **git log --merge:** produces a log with a list of commits that conflict between branches
+- **git diff:** finds differences between states of a repo/files
+- **git merge --abort:** will exit from the merge process and return the branch to previous state.
+- **git rebase --abort:** completely undo the rebase. You can also run ``git rebase --skip`` to skip the commit (none of the changes introduced by bad commit will be included)
+
+## Version Control
+**Procedues/Commands:**
+
+**Tracking in Git:**
+
+- **git diff:** compares changes from current working directory and last commit, or between two commits
+- **git log:** shows commit history (includes _author_, _date_, and _commit messages_)
+     - **-n#:** shows specific # of lines
+- **git blame:** shows revision history of a file with author and date of each change
+-  **git status:** shows current status of repository including which files have modified, stage changes, and untracked files
+
+**Committing Changes:**
+
+- **git add:** stage the changes to include to next commit
+- **git commit:** create a new commit
+     - **-m:** adds a comment
+
+**Undo Staged Changes:**
+
+- **git status:** see which changes are staged
+- **git reset:** unstage all changes followed by name of file(s) to unstage
+- **git restore:** needed to place file back in working tree/directory
