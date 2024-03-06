@@ -33,3 +33,21 @@
   - Create a new list for a board
     - Click create list
     - Give a label & name, etc
+
+- Create a label
+  - Click on `Project information` in the left column.
+  - Click on `Labels` in the left column.
+  - Click the blue `New label` button in the top right of 
+    the webpage.
+    > You should now be on the `New label` webpage.
+  - In the `Title` field, enter `In Progress`.
+  - Enter the following markdown text in the `Description` 
+    box:
+
+    ```markdown
+    Issues that are currently being worked on
+    ```
+
+  - Select any `Background color` you want.
+  - Click `Create label`.
+
