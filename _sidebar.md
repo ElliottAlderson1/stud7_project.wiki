@@ -1,10 +1,12 @@
 - [Home](Home)
 
 - [Module 1 Wiki Page](Module 1 Wiki Page)
-  - <details><summary>[Linux](Linux Notes)</summary>
      <ul>[Linux Terminal](Terminal-intro)</ul>
-   
- 
+     <ul>[GitLab](Git-Lab)</ul>
+     <ul>[Git](Git)</ul>
+     <ul>[VS Code](VS Code)</ul>
+
+  
 
 - [Module 2 Wiki Page](Module 2 Wiki Page)
 
