@@ -1,5 +1,3 @@
-[[Link Text|nameofwikipage]]
-
 ## Introduction to Agile, DevOps, Scrum.
 Notes on can be found here:
 - [[Agile|Agile]]
