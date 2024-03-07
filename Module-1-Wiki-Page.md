@@ -9,3 +9,5 @@
 - [Git](Git)
 
 - [VS Code](VS Code)
+
+- [Gen notes](Gen notes)
