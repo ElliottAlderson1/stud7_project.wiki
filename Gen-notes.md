@@ -1,7 +1,7 @@
 ## Introduction to Agile, DevOps, Scrum.
 Notes on can be found here:
 - [[Agile|Agile]]
-- [[DevOps|Intro to Dev Ops]]
+- [[DevOps|Intro-to-Dev-Ops]]
 - [[Scrum|Scrum Methodology]]
 - [[Project Management with GitLab|Project Management with GitLab]]
 
