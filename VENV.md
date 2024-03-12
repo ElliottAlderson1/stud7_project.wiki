@@ -14,3 +14,34 @@
 - ```deactivate``` - deactivates the virtual environment
 - There are global and local environments. When you are calling ```pip3/python3``` you are referring to the global environment. When you call ```pip/python``` you are referring to the local environment.
 
+## Operators
+- Arithmetic Operators
+   - + - add
+   - - - subtract
+   - * - multiply
+   - / - divide
+   - % - modulo
+   - // - integer division
+   - ** - exponent
+- Comparison Operators
+   - == - __eq__ - equal to
+   - != - __ne__ - not equal to
+   - > - __gt__ - greater than
+   - < - __lt__ - less than
+   - >= - __ge__ - greater than or equal to
+   - <= - __le__ - less than or equal to
+   - Able to overload comparison operators by defining the respective function in a class.
+- Logical Operators
+   - and - only true if both are true
+   - not - opposite of input
+   - or - true if both are not false
+   - There is a priority NOT > AND > OR
+- Bitwise Operators
+   - & - AND
+   - | - OR
+   - ^ - XOR
+   - ~ - NOT
+   - >> - BINARY RIGHT SHIFT
+   - << - BINARY LEFT SHIFT
+- Order of Operations
+   - ```(), **, ~, *, /, //, %, +, -, <<, >>, &, ^, |, ==, !=, >, >=, <, <=, is, is not, in, not in, not, and, or```
