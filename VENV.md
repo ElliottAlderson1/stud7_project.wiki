@@ -14,6 +14,7 @@
 - ```deactivate``` - deactivates the virtual environment
 - There are global and local environments. When you are calling ```pip3/python3``` you are referring to the global environment. When you call ```pip/python``` you are referring to the local environment.
 
+
 ## Operators
 - Arithmetic Operators
    - + - add
@@ -61,6 +62,12 @@
   - .format - ```str1 = "{} uses {}.".format("New York", "EST")
   - f-strings - ```str = f'1 {unit}'
   - template - t1 = Template("Destination: $place.")
+  - Slicing - returns string at the provided indexes
+>>```python
+>>s = 'foobar'
+>>s[2:5]
+>>'oba'
+>>```
 - Methods:
   - ```capitalize()``` - Capitalize beginning of sentences.
   - ```casefold()``` - More aggressive lower method.
@@ -83,3 +90,5 @@
   - ```swapcase()``` - upper to lower, lower to upper.
   - ```split(delimiter)``` - returns list with string broken up based on delimiter
   - ```"".join(<list/strings>)``` - used to join elements with the supplied string.
+
+
