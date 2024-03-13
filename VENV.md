@@ -91,4 +91,41 @@
   - ```split(delimiter)``` - returns list with string broken up based on delimiter
   - ```"".join(<list/strings>)``` - used to join elements with the supplied string.
 
+## Tuples
+- Tuples are ordered, duplicates are allowed, and they are immutable.
+- Tuples are created by calling the ```tuple()``` constructor or using ```( )```
 
+## Lists
+- Lists are ordered, mutable, and may contain duplicate values.
+- Lists are created by calling the ```list()``` constructor or using ```[]```
+- Methods:
+   - ```append(x)``` - Appends item to the end of the list.
+   - ```count(x)``` - Counts how many time and element appears in the list.
+   - ```index(x)``` - Returns the first index at which the given element occurs.
+   - ```pop()``` - Removes and returns the last element.
+   - ```reverse()``` - Reverses the order of the elements.
+   - ```sort()``` - Sorts the elements of a list. Numerical.
+      - ```sorted()``` - Sorts string elements in a list in ascending order.
+   - ```extend()``` - Adds contents of List2 to the end of List1.
+   - ```clear()``` - This function is used to erase all the elements in the list. After this operation, the list will be empty.
+
+
+## Dictionaries
+- Ordered, Key Value Pair, Mutable, No Duplicates.
+- Able to add or remove items.
+- Dictionaries cannot have two items with the same key.
+   - Duplicate values will overwrite existing values.
+- Can be initialized by the constructor ```dict()``` or ```{ }```
+- ```keys()``` - returns all keys in the dictionary.
+- ```values()``` - Returns all the values in the dictionary.
+- ```items()``` - Returns all key/value pairs in the dictionary.
+- ```sorted()``` - takes the keys from the dictionary and sorts them. Returns a list of the keys in sorted order.
+- You can sort values in a dictionary by using a lambda function.
+>```python
+>sorted_people = sorted(people.items(), key = lambda item: item[1])
+>dict(sorted_people)
+>```
+- ```update()``` - Add to dictionary from another list, set, or dictionary.
+- ```setdefault()``` - Create a variable and assign a copy of the dictionary keys to it.
+   - Changes to copy do not affect original.
+- ```pop(), del, popitem(), clear()``` - These methods can all be used to remove an item from a dictionary.
