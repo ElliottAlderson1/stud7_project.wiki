@@ -1,3 +1,6 @@
 ## How to Pages
 
-- [Python](Python)
+<p>
+<details>
+<summary>Python</summary>
+- [Virtual Environments](VENV)
