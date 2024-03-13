@@ -6,5 +6,4 @@
 - [Networking](Networking)
 - [Searching Commands](Searching Commands)
 - [Sys Admin](Sys Admin)
-- [Rocky 8 install](Rocky 8 install)
 - [Shell scripting](Shell scripting)
