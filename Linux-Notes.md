@@ -2,3 +2,9 @@
 
 - [Linux Terminal](Linux-1-Linux-terminal-intro)
 - [Create VM w/ ESXi](VM creation)
+- [CLI, Files and Directories](CLI,Files and Directories)
+- [Networking](Networking)
+- [Searching Commands](Searching Commands)
+- [Sys Admin](Sys Admin)
+- [Rocky 8 install](Rocky 8 install)
+- [Shell scripting](Shell scripting)
