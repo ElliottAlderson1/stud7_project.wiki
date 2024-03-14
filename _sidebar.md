@@ -9,9 +9,9 @@
   
 
 - [Module 2 Wiki Page](Module 2 Wiki Page)
-   <p>
-   <details>
-   <summary>Python</summary>
+ <p>
+ <details>
+ <summary>Python</summary>
 
 - [Virtual Environments](VENV)
 - [Dev Tools](Dev Tools Using Python)
