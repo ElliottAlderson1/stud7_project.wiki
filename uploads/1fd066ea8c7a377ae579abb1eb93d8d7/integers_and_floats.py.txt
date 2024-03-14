@@ -1,0 +1,24 @@
+hello = 'hello'
+my_int = 12
+print(f'{hello} {my_int}')
+
+print(f'The first variable is a {type(hello)} and the second variable is a {type(my_int)}.')
+
+new_int = 3
+print(f'The product of {my_int} and {new_int} is {my_int * new_int}')
+
+print(f'{my_int} divided by {new_int} is {my_int // new_int}.')
+
+print(f'{my_int} to the power of {new_int} is {my_int ** new_int}.')
+
+my_int, new_int = 12, -5
+
+print(f'The remainder of {my_int} divided by {new_int} is {my_int % new_int}')
+
+print(f'The absolute value of {new_int} is {abs(new_int)}')
+
+print(f'{my_int} is equal to {new_int}: {my_int == new_int}')
+
+print(f'{my_int} is greater than {new_int}: {my_int > new_int}')
+
+print(f'{my_int} is less than or equal to {new_int}: {my_int <= new_int}')
