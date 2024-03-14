@@ -1,0 +1,97 @@
+# names = ['jessica', 'dave', 'mark', 'samantha']
+# for name in names:
+#     print(name)
+
+# for i in range(15, 21):
+#     print(i)
+
+# names_list = ['sarah', 'john', 'karen', 'joe']
+# for name in names_list:
+#     print(f'Hello, {name}.')
+
+# count = 0
+# while count != 11:
+#     print(count)
+#     count += 1
+
+# new_range = range(5, 11)
+# print(new_range)
+
+# odd_range = range(1, 6)
+# for i in odd_range:
+#     if i % 2 != 0:
+#         print(i)
+
+# new_names = ['abby', 'ben', 'chris']
+# empty_list = []
+# for i in new_names:
+#     empty_list.append(i)
+# print(new_names == empty_list)
+
+# for i in range(1,6):
+#     if i == 4:
+#         break
+#     else:
+#         print(i)
+
+# new_num_list = [1, 2, 3, 4, 5]
+# empty_num_list = []
+# for i in new_num_list:
+#     empty_num_list.append(i ** 2)
+# print(empty_num_list)
+
+# letters = ['a', 'b', 'c', 'd', 'e', ]
+# for i in letters:
+#     if i == 'c':
+#         continue
+#     else:
+#         print(i)
+
+dict1 = {
+    'n1': 1000,
+    'n2': 2000,
+    'n3': 3000,
+    'n4': 4000,
+    'n5': 5000
+}
+# new_empty_list = []
+# for i in dict1.values():
+#     if i >= 3000:
+#         new_empty_list.append(i)
+#     else:
+#         continue
+# print(new_empty_list)
+
+# for key, value in dict1.items():
+#     if value < 4000:
+#         dict1[key] += 1000
+# print(dict1)
+
+# while True:
+#     name = input("What is your name? ")
+#     if name == 'quit':
+#         print("Thanks for playing!")
+#         break
+#     elif name == 'steve':
+#         continue
+#     else:
+#         print(f'Hello {name}!')
+
+# import random
+# some_number =  random.randint(1,10)
+# random_number = random.randint(1,100)
+# for_list = []
+# for i in range(1, random_number+1):
+#     for_list.append('arbitrary value')
+# print(for_list)
+
+# from time import sleep
+# counter = 10
+# while counter > -1:
+#     sleep(1)
+#     if counter > 0:
+#         print(f'Time before liftoff is {counter} seconds.')
+#         counter += -1
+#     else:
+#         print("LIFTOFF!")
+#         break
