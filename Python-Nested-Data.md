@@ -1,10 +1,10 @@
 **Useful Files**
 
-[nested_data.py](uploads/6f24b5b483930d8f5184aa29702d3d37/nested_data.py)
+[nested_data.py.txt](uploads/a1b7073f77a36afd73608fa89b9560c4/nested_data.py.txt)
 
-[if_else_user_input.py](uploads/92ea826567bb8f5218ec5dc89297ebbd/if_else_user_input.py)
+[if_else_user_input.py.txt](uploads/5f8a0e54af8223c0d1a32c8e4929190a/if_else_user_input.py.txt)
 
-[loops_and_ranges.py](uploads/4fab383567ab46e30aa4cb5f33ecf40e/loops_and_ranges.py)
+[loops_and_ranges.py.txt](uploads/79a9180901a93b4102cd12eca4e9946c/loops_and_ranges.py.txt)
 
 **Procedures/Commands**
 
