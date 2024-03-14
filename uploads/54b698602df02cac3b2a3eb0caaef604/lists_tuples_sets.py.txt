@@ -1,0 +1,85 @@
+integers = [1, 2, 3, 4, 5]
+print(integers)
+
+strings = ('look', 'these', 'are', 'my', 'strings')
+print(strings)
+
+int_set = {1, 2, 2, 4, 5}
+print(int_set)
+
+new_integers = [1, 2, 2, 4, 5]
+new_integers = set(new_integers)
+print(new_integers)
+
+strings = set(strings)
+print(strings)
+
+integers = tuple(integers)
+print(integers)
+
+my_strings = ['alpha', 'bravo', 'charlie', 'echo', 'foxtrot']
+print(my_strings)
+
+print(len(my_strings))
+
+print(my_strings[1])
+
+print(my_strings[-2:])
+
+print(my_strings[1:-1])
+
+my_strings.append('golf')
+print(my_strings)
+
+my_strings.insert(3, 'delta')
+print(my_strings)
+
+my_strings.extend(['hotel', 'india', 'juliet'])
+print(my_strings)
+
+last_item = my_strings.pop()
+print(last_item)
+print(my_strings)
+
+my_strings.reverse()
+print(my_strings)
+
+my_strings.sort()
+print(my_strings)
+
+my_strings.sort(reverse=True)
+print(my_strings)
+
+my_nums = [1, 2, 3, 4, 5]
+print(my_nums)
+
+print(min(my_nums))
+print(max(my_nums))
+
+print(my_strings.index('delta'))
+
+print('zulu' in my_strings)
+
+my_string = ', '.join(my_strings)
+print(my_string)
+
+new_list = my_string.split(', ')
+print(new_list)
+
+print(my_strings == new_list)
+
+del new_list[3]
+print(new_list)
+
+new_list.remove('india')
+print(new_list)
+
+new_list[2:4] = ['alpha', 'bravo']
+print(new_list)
+
+my_tuple = tuple(new_list)
+# my_tuple[2:4] = ['alpha', 'bravo']
+# print(my_tuple)
+
+my_set = set(my_tuple)
+print(my_set)
