@@ -1,0 +1,38 @@
+name1 = 'ben'
+print(name1)
+
+name2 = 'bill'
+name3 = 'bob'
+name4 = 'bryce'
+print(name2, name3, name4)
+
+print(dir(name1))
+
+hello_world = 'Hello World.'
+print(len(hello_world))
+
+print(hello_world[:3])
+
+print(hello_world[-3:])
+
+print(hello_world.count("o"))
+
+print(hello_world.find("llo"))
+
+print(hello_world.lower())
+
+print(hello_world.upper())
+
+print(hello_world.replace('World', 'America'))
+
+hello = 'hello,'
+karen = 'karen'
+print(hello + ' ' + karen + '.')
+
+name = 'John'
+age = 30
+print(f'{name} and I am {age} years old.')
+
+print(f'{hello} {karen}.')
+
+print(f'{hello} {karen}.'.title())
