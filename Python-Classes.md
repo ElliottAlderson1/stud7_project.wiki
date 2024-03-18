@@ -1,11 +1,3 @@
-**Useful Files**
-[class_inheritance.py.txt](uploads/80bbadae8a0c595aed37ea6fac2dbbcf/class_inheritance.py.txt)
-
-[class_instances.py.txt](uploads/ad5497bfc0a850cac40a24447bdab344/class_instances.py.txt)
-
-[class_variables.py.txt](uploads/8a69d0211bc225ccdb7400c9d01f404b/class_variables.py.txt)
-
-
 **Procedures/Commands**
 
 - Use two functions to list attributes of an instance/object:
@@ -32,3 +24,10 @@ Student.tostring() # Student Class Attributes: name=unknown
 student1 = Student("Guest")
 student1.speak()
 ```
+**Examples**
+
+[class_inheritance.py.txt](uploads/80bbadae8a0c595aed37ea6fac2dbbcf/class_inheritance.py.txt)
+
+[class_instances.py.txt](uploads/ad5497bfc0a850cac40a24447bdab344/class_instances.py.txt)
+
+[class_variables.py.txt](uploads/8a69d0211bc225ccdb7400c9d01f404b/class_variables.py.txt)
