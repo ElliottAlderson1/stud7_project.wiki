@@ -1,0 +1,99 @@
+class Car:
+    pass
+
+car1 = Car()
+car2 = Car()
+
+car1.make, car1.model = 'ford', 'mustang'
+car2.make, car2.model = 'toyota', 'corolla'
+print(car1.model, car2.model)
+
+class Dog:
+    pass
+
+dog1 = Dog()
+dog2 = Dog()
+
+dog1.name, dog1.breed = 'spot', 'terrier'
+dog2.name, dog2.breed = 'honey', 'rottweiler'
+print(dog1.name, dog1.breed)
+
+class SportsTeam:
+    def __init__(self, name, city, sport):
+        self.name = name
+        self.sport = sport
+        self.city = city
+
+team1 = SportsTeam('Sharks', 'Boston', 'Hockey')
+team2 = SportsTeam('Tornadoes', 'Tennessee', 'Baseball')
+print(team1.name, team1.city, team1.sport)
+
+class Vehicle:
+    def __init__(self, brand, max_speed, mileage):
+        self.brand = brand
+        self.max_speed = max_speed
+        self.mileage = mileage
+
+vic1 = Vehicle('Toyota', 160, 4000)
+vic2 = Vehicle('Ford', 200, 14000)
+print(vic1.brand, vic1.max_speed, vic1.mileage)
+
+class FootballPlayer:
+    def __init__(self, fname, lname, age, team):
+        self.fname = fname
+        self.lname = lname
+        self.age = age
+        self.team = team
+
+player1 = FootballPlayer('John', 'Doe', 28, 'Bears')
+print(type(player1))
+
+print(isinstance(player1, FootballPlayer))
+
+class Person:
+    def __init__(self, fname, lname):
+        self.fname = fname
+        self.lname = lname
+        self.fullname = f'{lname}, {fname}'
+        self.email = f'{fname}.{lname}@gmail.com'
+
+person1 = Person('John', 'Doe')
+print(person1.email)
+
+class NetworkDevice:
+    def __init__(self, manufacturer, model, enclave):
+        self.manufacturer = manufacturer
+        self.model = model
+        self.enclave = enclave
+        self.domain_name = f'{enclave}.local'
+
+nd1 = NetworkDevice('KLAS', 'V2', 'JIANT')
+print(nd1.enclave)
+
+class Router:
+    def __init__(self, manufacturer, model, os_version):
+        self.manufacturer = manufacturer
+        self.model = model
+        self.os_version = os_version
+
+    def get_ip(self):
+        primary_ip = input("What is your IP address? ")
+        self.primary_ip = primary_ip
+
+router1 = Router('KLAS', 'V2', '1.7.21')
+router1.get_ip()
+print(router1.primary_ip)
+
+class TodoItem:
+    def __init__(self, description, due_date, priority):
+        self.description = description
+        self.due_date = due_date
+        
+        PRIORITY_CHOICES = ['low', 'medium', 'high']
+
+        if priority in PRIORITY_CHOICES:
+            self.priority = priority
+        else:
+            raise ValueError('Please enter an appropriate priority level: low, medium, or high')
+
+todoitem1 = TodoItem('whoa', '04mar', 'super high')
