@@ -1,0 +1,68 @@
+numbers = [num for num in range(1,11)]
+print(numbers)
+
+even_numbers = [num for num in range(1, 16) if num % 2 == 0]
+print(even_numbers)
+
+single_letters = ['a', 'b', 'c', 'd', 'e']
+identical_list = [letter for letter in single_letters]
+print(single_letters == identical_list)
+
+sentence = 'peter piper picked a peck of pickled peppers.'
+vowels = ['a', 'e', 'i', 'o', 'u']
+sentence_vowels = [char for char in sentence if char in vowels]
+print(sentence_vowels)
+
+tiny_nums = [1,2,3,4,5]
+multiplied = [num * 2 for num in tiny_nums]
+print(multiplied)
+
+basic_list = [1,2,3,4,5]
+squares = [num ** 2 for num in basic_list]
+print(squares)
+
+evens = [num for num in range(1,21) if num % 2 ==0]
+print(evens)
+
+mega_list = [num for num in range(1,21) if num % 2 == 0 and num > 10]
+print(mega_list)
+
+through_4 = [1,2,3,4]
+through_5 = [2,3,4,5]
+combined = [num for num in through_4 if num in through_5]
+print(combined)
+
+squared = [num ** 2 for num in range(1,6) if num >= 3]
+print(squared)
+
+vehicles = {
+    'sedan': 3000,
+    'SUV': 4000,
+    'pickup': 5000,
+    'minivan': 3200,
+    'van': 4800,
+    'semi': 27000,
+    'bike': 14,
+    'motorcycle': 220 
+}
+over_3000 = [vehicle for vehicle, weight in vehicles.items() if weight > 3000]
+print(over_3000)
+
+have_a_6 = [num for num in range(1,200) if '6' in str(num)]
+print(have_a_6)
+
+twister = 'peter piper picked a peck of pickled peppers.'
+white_space = [char for char in twister if char == ' ']
+print(len(white_space))
+
+pairs = {
+    'key1': 'value1',
+    'key2': 'value2',
+    'key3': 'value3',
+}
+
+list_of_tuples = [(key, value) for key, value in pairs.items()]
+
+words = ['she', 'sells', 'seashells', 'by', 'the', 'seashore']
+word_lengths = {word: len(word) for word in words}
+print(word_lengths)
