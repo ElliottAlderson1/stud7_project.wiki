@@ -15,6 +15,8 @@
 
 - [Virtual Environments](VENV)
 - [Dev Tools](Dev Tools Using Python)
+- [Classes](Python Classes)
+- [Comprehensions](Python Comprehensions)
 - [Dictionaries](Python Dictionaries)
 - [Learning Documentation](Python Learning Documentation)
 - [List and Tuple Methods](Python List and Tuple Methods)
