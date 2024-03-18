@@ -1,0 +1,90 @@
+class Truck:
+    fuel = 'gasoline'
+    
+    def __init__(self, make, model):
+        self.make = make
+        self.model = model
+
+truck1 = Truck('Toyota', 'Tacoma')
+print(truck1.fuel)
+
+class BasketBallTeam:
+    sport = 'basketball'
+    
+    def __init__(self, name, city, state):
+        self.name = name
+        self.city = city
+        self.state = state
+
+team1 = BasketBallTeam('Bulls', 'Chicago', 'Illinois')
+print(team1.sport)
+
+class Student:
+    available_courses = ['english', 'algebra I', 'algebra II', 'geography', 'biology', 'chemistry']
+    
+    def __init__(self, fname, lname, courses):
+        self.fname = fname
+        self.lname = lname
+        self.courses = courses
+
+student1 = Student('Amy', 'Lee', 'english')
+print(student1.courses)
+print(Student.available_courses)
+
+class Switch:
+    management_interface = 'Vlan1000'
+    
+    def __init__(self, manufacturer, model, serial_number):
+        self.manufacturer = manufacturer
+        self.model = model
+        self.serial_number = serial_number
+
+switch1 = Switch('KLAS', '26G', '1076847')
+print(switch1.management_interface)
+print(switch1.__dict__)
+
+class Computer:
+    os = 'windows'
+    
+    def __init__(self, cpus, ram, storage_cap):
+        self.cpus = cpus
+        self.ram = ram
+        self.storage_cap = storage_cap
+
+computer1 = Computer(4, 16, 512)
+print(computer1.os)
+computer1.os = 'linux'
+print(computer1.os)
+
+class Dog:
+    is_a_good_dog = True
+    
+    def __init__(self, name, breed):
+        self.name = name
+        self.breed = breed
+        self.tricks = []
+
+    def add_trick(self, trick):
+        self.tricks.append(trick)
+
+dog1 = Dog('Spot', 'Terrier')
+dog1.add_trick('Sit')
+print(dog1.tricks)
+
+class Employee:
+    base_multiplier = .01
+    num_of_emps = 0
+    
+    def __init__(self, fname, lname, years_employed, pay):
+        self.fname = fname
+        self.lname = lname
+        self.years_employed = years_employed
+        self.pay = pay
+        Employee.num_of_emps += 1
+
+    def pay_raise(self):
+        return (Employee.base_multiplier * self.years_employed * self.pay)
+    
+emp1 = Employee('John', 'Doe', 6, 40000)
+print(emp1.pay_raise())
+print(Employee.num_of_emps)
