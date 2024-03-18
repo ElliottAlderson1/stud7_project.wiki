@@ -1,0 +1,105 @@
+class Alpha:
+    def __init__(self, identifier):
+        self.identifier = identifier
+
+    def id_print(self):
+        print(f'The identifier is {self.identifier}.')
+
+alpha1 = Alpha(2)
+alpha1.id_print()
+
+class Bravo(Alpha):
+    pass
+
+bravo1 = Bravo(3)
+bravo1.id_print()
+
+class Charlie(Alpha):
+    def id_print(self):
+        print(f'The identifier do in fact be {self.identifier}.')
+
+charlie1 = Charlie(5)
+charlie1.id_print()
+
+class Car:
+    fuel = 'gasoline'
+    
+    def __init__(self, make, model):
+        self.make = make
+        self.model = model
+
+car1 = Car('Toyota', 'Tacoma')
+print(car1.fuel)
+print(Car.fuel)
+
+class ElectricCar(Car):
+    fuel = 'electricity'
+    voltage = 350
+
+electric1 = ElectricCar('Tesla', 'Roadster')
+print(electric1.fuel, electric1.voltage)
+
+class NetworkDevice:
+    enclave = 'unknown'
+    
+    def __init__(self, hostname, primary_ip, site):
+        self.hostname = hostname
+        self.primary_ip = primary_ip
+        self.site = site
+
+    def fqdn(self):
+        return f'{self.hostname}.{self.site}.mil'
+    
+nd1 = NetworkDevice('BR46-J-S', '22.134.159.100', 'Da Beach')
+print(nd1.fqdn())
+
+class RedDevice(NetworkDevice):
+    enclave = 'red'
+    def fqdn(self):
+        return f'{self.hostname}.{self.site}.{self.enclave}.mil'
+    
+nd2 = RedDevice('BR46-J-S', '22.134.159.100', 'Beach')
+print(nd2.fqdn())
+
+class YellowDevice(NetworkDevice):
+    enclave = 'yellow'
+    def fqdn(self):
+        return f'{self.hostname}.{self.site}.{self.enclave}.mil'
+    
+nd3 = YellowDevice('BR46-J-S', '22.134.159.100', 'Beach')
+print(nd3.fqdn())
+
+class Vehicle:
+    terrain = 'unknown'
+    
+    def __init__(self, displacement, top_speed):
+        self.displacement = displacement
+        self.top_speed = top_speed
+    
+vic1 = Vehicle('idk', 200)
+print(vic1.terrain)
+
+class OffroadVehicle(Vehicle):
+    terrain = 'dirt'
+    def __init__(self, displacement, top_speed, no_of_wheels):
+        self.displacement = displacement
+        self.top_speed = top_speed
+        self.no_of_wheels = no_of_wheels
+
+vic2 = OffroadVehicle('idk', 200, 4)
+print(vic2.no_of_wheels)
+
+class Car2(Vehicle):
+    terrain = 'street'
+    def __init__(self, displacement, top_speed, no_of_wheels, fuel_capacity, total_range):
+        self.displacement = displacement
+        self.top_speed = top_speed
+        self.no_of_wheels = no_of_wheels
+        self.fuel_capacity = fuel_capacity
+        self.total_range = total_range
+
+    def fuel_economy(self):
+        return round(self.total_range / self.fuel_capacity, 1)
+    
+car1 = Car2('None', 200, 4, 15, 350)
+print(car1.fuel_economy())
