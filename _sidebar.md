@@ -23,6 +23,7 @@
 - [List Modification](Python List Modification)
 - [Nested Data](Python Nested Data)
 - [String Methods](Python String Methods)
+- [Various Examples](Various Examples)
 </details>
 </p>
 
