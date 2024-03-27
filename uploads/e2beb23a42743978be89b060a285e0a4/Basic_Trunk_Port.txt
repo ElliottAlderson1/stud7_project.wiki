@@ -1,0 +1,4 @@
+switchport mode trunk
+switchport trunk native vlan 888
+switchport trunk allowed vlan 10,200,99
+switchport nonegotiate
