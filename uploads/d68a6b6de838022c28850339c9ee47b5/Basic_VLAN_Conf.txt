@@ -1,0 +1,17 @@
+en
+conf t
+vlan 10
+name DATA
+int vlan 10
+description DATA
+vlan 200
+name DATA
+int vlan 200
+description VOICE
+vlan 99
+name PRINTER
+int vlan 99
+description PRINTER
+vlan 166
+name UNUSED
+state suspend
