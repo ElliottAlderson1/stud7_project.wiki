@@ -1,0 +1,46 @@
+enable
+configure terminal
+hostname Core2
+no ip domain-lookup
+username admin secret password
+enable secret password
+ip domain-name DEVOPS
+crypto key generate rsa general-keys modulus 2048
+interface vlan 1
+shutdown
+vlan 1000
+name MGMT
+interface vlan 1000
+ip address 10.10.100.2 255.255.255.0
+ip default-gateway 10.10.100.254
+ip ssh time-out 60
+ip ssh version 2
+vtp mode transparent
+line vty 0 15
+transport input ssh
+transport output ssh
+logging synchronous
+login local
+line con 0
+logging synchronous
+login local
+exit
+banner motd ^
+YOU ARE ACCESSING A US GOVERNMENT DEVICE. UNAUTHORIZED USERS WILL BE PERSECUTED.
+^
+service password-encryption
+vlan 10
+name DATA
+int vlan 10
+description DATA
+vlan 200
+name DATA
+int vlan 200
+description VOICE
+vlan 99
+name PRINTER
+int vlan 99
+description PRINTER
+vlan 166
+name UNUSED
+state suspend
