@@ -11,8 +11,8 @@
 
 - [Module 2 Wiki Page](Module 2 Wiki Page)
    <p>
-<details>
-<summary>Python</summary>
+   <details>
+   <summary>Python</summary>
 
    - [Virtual Environments](VENV)
    - [Dev Tools](Dev Tools Using Python)
@@ -30,7 +30,7 @@
 
 
 - [Module 3 Wiki Page](Module 3 Wiki Page)
-<p>
-<details>
-<summary>Cisco</summary>
+   <p>
+   <details>
+   <summary>Cisco</summary>
 - [Module 4 Wiki Page](Module 4 Wiki Page)
