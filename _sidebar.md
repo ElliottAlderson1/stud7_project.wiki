@@ -1,6 +1,7 @@
 - [Home](Home)
 
 - [Module 1 Wiki Page](Module 1 Wiki Page)
+
      <ul>[Linux Terminal](Terminal-intro)</ul>
      <ul>[GitLab](Git-Lab)</ul>
      <ul>[Git](Git)</ul>
@@ -10,7 +11,8 @@
 
 - [Module 2 Wiki Page](Module 2 Wiki Page)
    <p>
-   <summary>Python</summary>
+<details>
+<summary>Python</summary>
 
    - [Virtual Environments](VENV)
    - [Dev Tools](Dev Tools Using Python)
@@ -28,5 +30,7 @@
 
 
 - [Module 3 Wiki Page](Module 3 Wiki Page)
-
+<p>
+<details>
+<summary>Cisco</summary>
 - [Module 4 Wiki Page](Module 4 Wiki Page)
