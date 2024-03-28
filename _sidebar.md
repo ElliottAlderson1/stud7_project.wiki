@@ -1,11 +1,14 @@
 - [Home](Home)
 
 - [Module 1 Wiki Page](Module 1 Wiki Page)
+   <p>
+   <details>
+   <summary>Intro to DevOps</summary>
 
-     <ul>[Linux Terminal](Terminal-intro)</ul>
-     <ul>[GitLab](Git-Lab)</ul>
-     <ul>[Git](Git)</ul>
-     <ul>[VS Code](VS Code)</ul>
+    - [Linux Terminal](Terminal-intro)
+    - [GitLab](Git-Lab)
+    - [Git](Git)
+    - [VS Code](VS Code)
 
   
 
