@@ -37,11 +37,12 @@
    <details>
    <summary>Cisco</summary>
   
-   - [ACL Configuration](ACL Configuration)
-   - [Basic Switch Configurations](Basic Switch Configurations)
-   - [EtherChannel Configuration](EtherChannel Configuration)
-   - [HSRP Configuration](HSRP Configuration)
-   - [Basic EIGRP Configurations](Basic EIGRP Configurations)
+   - [ACL Conf](ACL Conf)
+   - [Basic Switch Conf](Basic Switch Conf)
+   - [EtherChannel Conf](EtherChannel Conf)
+   - [HSRP Conf](HSRP Conf)
+   - [GRE Conf](GRE Conf)
+   - [Basic EIGRP Conf](Basic EIGRP Conf)
    - [Static Routes/Info Commands](Static Routes/Info Commands)
    - [STP Basic Commands](STP Basic Commands)
    - [VRF-LITE Conf](VRF-LITE Conf)
