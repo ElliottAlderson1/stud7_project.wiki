@@ -54,6 +54,11 @@
    <details>
    <summary>API</summary>
 
+   - [HTTP Requests](HTTP Requests)
+   - [REST API](REST API)
+   </details>
+   </p>
+
 
 
 
