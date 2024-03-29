@@ -41,6 +41,7 @@
    - [Basic Switch Configurations](Basic Switch Configurations)
    - [EtherChannel Configuration](EtherChannel Configuration)
    - [HSRP Configuration](HSRP Configuration)
+   - [Basic EIGRP Configurations](Basic EIGRP Configurations)
    - [Static Routes/Info Commands](Static Routes/Info Commands)
    - [STP Basic Commands](STP Basic Commands)
    - [VRF-LITE Conf](VRF-LITE Conf)
