@@ -1,9 +1,12 @@
 **How to-Steps**
+Build virtual environment (``python3 -m venv <name of venv>``), ``cd`` into it and activate it (``source bin/activate``). Once in there make sure the virtual environment is using the latest version of PIP: `pip install --upgrade pip`. 
+
+The install the request package into the VE: `pip install requests`
+
+Create a new script where the API call will be generated.
 
 - Process to start using the requests library for python it can be installed using ``$python -m pip install requests``, use the library in code using the ``import requests``
 - You can also use URLLIB3 which simplifies interacting with web services. Install using ``pip install urllib3``, use the library in code using the ``import urllib3``
-
-After building your virtual environment (``python3 -m venv <name of venv>``), ``cd`` into it and activate it (``source bin/activate``). Once in there create a new script where the API call will be generated.
 
 - When building an API in a script it must have the following components (each of these will be their own variables):
      - Method
