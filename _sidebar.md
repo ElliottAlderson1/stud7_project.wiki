@@ -67,6 +67,8 @@
    <summary>Ansible</summary>
    
    - [Intro](Intro)
+   - [Inventories](Inventories)
+   - [Basic Linux Setup](Basic Linux Setup)
    
 
 
