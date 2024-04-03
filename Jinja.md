@@ -37,7 +37,7 @@ interface {{ interface.name }}
     <li class="{{ loop.cycle('odd', 'even') }}">{{ row }}</li>
 {% endfor %}
 ```
-- Helpers: ![jinja_helpers](uploads/b2ff424c88b7f99245266bddf0786b40/jinja_helpers.png)
+![jinja_helpers](uploads/5c87579c6ba3b7069e0d8e1391881e9e/jinja_helpers.png)
 - Data can be manipulated through small functions and methods, such as:
   - ``{{ my_word | lower }}``
   - ``{{ answers | replace('no', 'yes') }}``
@@ -70,4 +70,14 @@ ip name-server 8.8.8.8
 ```
 - Variables can be modified by filters, separated using the ``|`` symbol, such as ``vlans | map(attribute="name") | list``
 
-![jinja_filters](uploads/6fc61ef79533d9082351e02050580e28/jinja_filters.png)
+![jinja_filters](uploads/91d971e0332a67a20a2799844776b8c1/jinja_filters.png)
+
+- Use ``|default('...')`` at the end of a variable in the template to set a value if none provided
+```jinja
+{% for interface in interfaces %}
+interface {{ interface.name }}
+  {{ 'no shutdown' if interface.state == 'enabled' else 'shutdown' }}
+  description {{ interface.description | default('no_description') }}
+!
+{% endfor %}
+```
