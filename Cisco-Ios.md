@@ -1,4 +1,4 @@
-**Procedures/Commands**
+**How to steps/Procedure**
 
 - Commands must be exactly the same as in the device's running-config:
 ```yaml
