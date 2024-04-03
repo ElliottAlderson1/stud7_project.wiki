@@ -69,6 +69,7 @@
    - [Intro](Intro)
    - [Inventories](Inventories)
    - [Basic Linux Setup](Basic Linux Setup)
+   - [Playbooks](Playbooks)
    
 
 
