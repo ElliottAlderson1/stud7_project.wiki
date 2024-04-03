@@ -37,3 +37,85 @@ you should use ansible_hostname since most likely the IP will be used in the inv
 ```
 - ``inventory_dir`` stores the absolute path for inventory file used by playbook
 - ``playbook_dir`` is the path for the directory of current playbook being executed
+- Using the debug module example:
+```yaml
+---
+- name: Debug Variables
+  hosts: all
+  gather_facts: false
+  connection: local
+
+  tasks:
+    - name: Debug MGMT
+      debug:
+        var: mgmt_int 
+```
+- To run a playbook use ``ansible-playbook <playbook_name> -i <inventoryfile_name>``
+  - To pass variables you can use ``ansible-playbook <playbook>.yml -e <variable>=<value>``
+  - To pass multiple variables you can use ``ansible-playbook <playbook>.yml -e "<variable>=<value> <variable>=<value>"``
+  - Can create a ``.yml`` file that defines variables (varible: value) then call upon it in playbook:
+```yaml
+---
+- name: Debug variables
+  hosts: localhost
+  gather_facts: false
+  connection: local
+  vars_files:
+    - my_vars.yml
+
+#CAN ALSO STATICALLY DEFINE
+  vars:
+    variable: value
+    variable: value
+```
+- Reference a name and variable and print a value using the below example:
+```yaml
+    - name: DEBUG AND PRINT THE MANAGEMENT INTERFACE
+      debug: 
+        msg: "The management interface for {{ inventory_hostname }} is {{ mgmt_int }}."
+```
+- To only run for one device add ``run_once: true`` to playbook task definition
+- Nest groups within themselves using the following structure:
+```yaml
+[all:children]
+<group_name> <- Creates parent group
+
+[<group_name>:children]
+routers <- Groups previously defined
+switches
+riverbeds
+```
+- See structure by debugging ``group`` special variable:
+```yaml
+    - name: DEBUG AND PRINT GROUPS
+      debug: 
+        var: groups
+      run_once: true
+```
+- Debug Ansible version:
+```yaml
+    - name: DEBUG AND PRINT ANSIBLE_VERSION
+      debug: 
+        msg: "Ansible Version: '{{ ansible_version }}'"
+      run_once: true
+```
+- To influence host variables and group variables, you can create ``host_vars`` and ``group_vars`` directories in the parent directory where playbook and inventory files are stored and make ``.yml`` or ``.json`` files which will automatically map 
+- Use the ``register`` task option to save the output of a task to a variable, example:
+```yaml
+    - name: Pull tenants from Nautobot
+      uri:
+        method: GET
+        url: https://demo.nautobot.com/api/tenancy/tenants
+        headers:
+          Content-Type: application/json
+          Accept: application/json
+          Authorization: Token aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+        validate_certs: false
+      register: nautobot_tenants
+
+    - name: Debug nautobot tenants
+      debug:
+        var: nautobot_tenants
+```
+- In the above tasks, you can use the ``count`` notation since the ``.json`` is a dictionary using the ``nautobot_tenants.json.count`` or the ``nautobot_tenants['json']['count']``
+- You can also use ``nautobot_tenants.json.results[0]`` to pull the first indexed item from the list
