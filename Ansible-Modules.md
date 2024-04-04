@@ -107,3 +107,57 @@ hosts: all
     ios_config:
       src: base.j2
 ```
+**COMPREHENSIVE FILE MODULE PLAYBOOK**
+```yaml
+---
+- name: USING THE FILE MODULE
+  hosts: localhost
+  connection: local
+  gather_facts: false
+  
+  tasks:
+    - name: PRINT TASK MESSAGE
+      debug:
+        msg: "The playbook is starting..."
+
+    - name: CREATE A DIRECTORY
+      file:
+        path: "{{ playbook_dir }}/my_new_directory/"
+        state: directory
+
+    - name: CREATE A FILE
+      file:
+        path: "{{ playbook_dir }}/my_new_directory/file_1.cfg"
+        mode: '0744'
+        state: touch
+
+    - name: CHANGE FILE PERMISSIONS
+      file:
+        path: "{{ playbook_dir }}/my_new_directory/file_1.cfg"
+        mode: a+x
+
+    - name: GIVE DIRECTORY INSECURE PERMISSIONS
+      file:
+        path: "{{ playbook_dir }}/my_new_directory"
+        state: directory
+        recurse: true
+        mode: '0777'
+
+    - name: CHANGE OWNER AND GROUP TO ROOT
+      file:
+        path: "{{ playbook_dir }}/my_new_directory/file_1.cfg"
+        owner: root
+        group: root
+      become: true
+
+    - name: DELETE THE FILE #HAVE TO RM -RF THE DIRECTORY OTHERWISE CREATE A FILE TASK WILL FAIL
+      file:
+        path: "{{ playbook_dir }}/my_new_directory/file_1.cfg"
+        state: absent
+      become: true
+
+    - name: DELETE THE DIRECTORY
+      file:
+        path: "{{ playbook_dir }}/my_new_directory"
+        state: absent
+```
