@@ -27,6 +27,10 @@
 Authentication, you need to generate a token and set the “Authorization” header to the token.
      - Include any additional headers required by your authentication mechanism. For example, OAuth2 requires a “Bearer” token prefix in the “Authorization” header.
 
+- Error Handling:
+     - ``Client Error 4xx`` means User sends a POST request but includes an unsupported media type
+     - ``Server Error 5xx`` means the server, while acting as a gateway or proxy, received an invalid response from an inbound server
+
 ![restful_url](uploads/0ceb752e02cc0eca863fa392dd9325eb/restful_url.png)
 
 - REST is set of constraints, RESTful is an API adhering to them:
