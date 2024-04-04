@@ -73,6 +73,7 @@
    - [Jinja](Jinja)
    - [Cisco Ios](Cisco Ios)
    - [Ansible Modules](Ansible Modules)
+   - [Dynamic Inventory](Dynamic Inventory)
    
 
 
