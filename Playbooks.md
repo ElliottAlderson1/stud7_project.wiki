@@ -161,3 +161,4 @@ riverbeds
         src: dhcp.j2
         dest: "./configs/{{ inventory_hostname }}.cfg"
 ```
+- Use the ``--ask-become-pass`` command when using ``become`` to pass the sudo password
