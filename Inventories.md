@@ -29,3 +29,22 @@
    }
 }
 ```
+- Basic inventory structure using groups:
+```
+[all:vars] <- Apply to each host
+domain_name=test.local
+
+[routers] <- Group
+lab08-red-router ansible_host=1.1.1.1
+lab08-yellow-router ansible_host=2.2.2.2 
+
+[routers:vars] <- Applies to all hosts in group
+mgmt_int=Loopback0
+
+[switches]
+lab08-red-switch ansible_host=3.3.3.3
+lab08-yellow-switch ansible_host=4.4.4.4
+
+[switches:vars]
+mgmt_int=Vlan1000
+```
