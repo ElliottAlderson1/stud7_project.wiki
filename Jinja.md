@@ -81,3 +81,28 @@ interface {{ interface.name }}
 !
 {% endfor %}
 ```
+- To set up a basic dhcp template use:
+```jinja
+{% for address in dhcp.excluded %}
+ip dhcp excluded-address {{ address }}
+{% endfor %}
+!
+{% for pool in dhcp.pools %}
+ip dhcp pool {{ pool.name | upper }}
+  network {{ pool.network }}
+  default-router {{ pool.default_router }}
+{% endfor %}
+```
+- To check for a state parameter:
+```jinja
+{% for vlan in vlans %}
+{% if vlan.state == "present" %}
+vlan {{ vlan.id }}
+{% if vlan.get('name') %}
+  name {{ vlan.name }}
+{% endif %}
+{% elif vlan.state == "absent" %}
+no vlan {{ vlan.id }}
+{% endif %}
+{% endfor %}
+```
