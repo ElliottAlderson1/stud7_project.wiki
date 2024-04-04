@@ -119,3 +119,45 @@ riverbeds
 ```
 - In the above tasks, you can use the ``count`` notation since the ``.json`` is a dictionary using the ``nautobot_tenants.json.count`` or the ``nautobot_tenants['json']['count']``
 - You can also use ``nautobot_tenants.json.results[0]`` to pull the first indexed item from the list
+- To display a list of vars that have a certain attribute use:
+```yaml
+    - name: GET ELEMENTS THAT HAVE A TRUE VALUE FOR STATUS AS A LIST
+      debug:
+        var: variable_name | selectattr("status") | list
+```
+- To display a certain attribute from a variable, such as a list of names:
+```yaml
+    - name: RETURN LIST OF ALL NAME KEYS IN THE VARIABLE_NAME LIST OF DICTIONARIES
+      debug:
+        var: variable_name | map(attribute="name") | list
+```
+- Can swap a value for another value using the built-in Python ``ternary`` operator:
+```yaml
+    - name: CONVERT BOOLEAN T/F TO SOMETHING MORE CONTEXTUAL FOR NETWORKING
+      debug:
+        var: interface_state | ternary("up", "down")
+
+    - name: CONVERT BOOLEAN T/F USING PROGRAMING LOGIC
+      debug:
+        msg: "{{ 'up' if interface_state else 'down' }}"
+```
+- To apply templates and make directories using a task:
+```yaml
+---
+- name: Test Templates
+  hosts: lab16_routers
+  gather_facts: false
+  connection: local
+
+  tasks:
+
+    - name: Create Configs Directory
+      file:
+        path: configs
+        state: directory
+
+    - name: Test DHCP Template
+      template:
+        src: dhcp.j2
+        dest: "./configs/{{ inventory_hostname }}.cfg"
+```
